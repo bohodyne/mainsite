@@ -23,6 +23,7 @@ const pagella = localFont({
   src: [
     { path: "./fonts/texgyrepagella-regular.woff2", weight: "400", style: "normal" },
     { path: "./fonts/texgyrepagella-italic.woff2", weight: "400", style: "italic" },
+    { path: "./fonts/texgyrepagella-bold.woff2", weight: "700", style: "normal" },
   ],
   variable: "--font-pagella",
   adjustFontFallback: false,
@@ -32,7 +33,7 @@ const pagella = localFont({
 export const metadata: Metadata = {
   title: "Bohemian Dynamics",
   description:
-    "We research, engineer, and forward-deploy sovereign-grade, frontier infrastructure for institutions and enterprises.",
+    "We research, engineer, and forward-deploy sovereign-grade, frontier infrastructure for mission-critical institutions and data-driven enterprises.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

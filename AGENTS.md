@@ -33,8 +33,8 @@ People should experience minimalism and premium. Empty space does the work, and 
 - "PRINCIPIA QUINTESSENTIA" stands only in the footer, upright, without a period.
 - "Open Source / Open Weights / Open Frontiers" has a line height of 0.8.
 - Page text is #252525. The thesis uses three text sizes: title, pull lines and reading text.
-- The verse is Bhagavad-gītā 18.32 in Prabhupada's exact As It Is wording. Don't reword it. The Sanskrit is upright.
-- Don't mention the data room.
+- The verse is Bhagavad-gītā 18.32. It stands above the thesis title, below the "Thesis" label, in the wording rānā approved in `app/thesis.tsx`. Don't reword it. The Sanskrit is upright, on two lines on wide screens. The translation has no quotation marks, and the source line is right-aligned.
+- The thesis mentions the data room once, in the benchmark paragraph: "All 43 ClickBench queries are in the data room."
 - Don't change the thesis wording without asking.
 
 <!-- BEGIN:nextjs-agent-rules -->
