@@ -33,7 +33,7 @@ const pagella = localFont({
 export const metadata: Metadata = {
   title: "Bohemian Dynamics",
   description:
-    "We research, engineer, and forward-deploy sovereign-grade, frontier infrastructure for institutions and enterprises.",
+    "We research, engineer, and forward-deploy sovereign-grade, frontier infrastructure for mission-critical institutions and data-driven enterprises.",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
