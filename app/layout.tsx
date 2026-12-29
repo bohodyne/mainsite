@@ -23,6 +23,7 @@ const pagella = localFont({
   src: [
     { path: "./fonts/texgyrepagella-regular.woff2", weight: "400", style: "normal" },
     { path: "./fonts/texgyrepagella-italic.woff2", weight: "400", style: "italic" },
+    { path: "./fonts/texgyrepagella-bold.woff2", weight: "700", style: "normal" },
   ],
   variable: "--font-pagella",
   adjustFontFallback: false,

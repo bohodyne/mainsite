@@ -196,6 +196,7 @@ a:focus-visible {
 
 .thesis blockquote footer {
   color: var(--grey);
+  text-align: right;
 }
 
 /* A new section: more space above. */
@@ -211,6 +212,12 @@ a:focus-visible {
   text-wrap: balance;
 }
 
+.thesis .statements {
+  margin: 14px 0;
+  font-style: italic;
+  text-align: right;
+}
+
 .results {
   width: 100%;
   margin: 18px 0;
@@ -222,18 +229,20 @@ a:focus-visible {
 
 .results th,
 .results td {
-  padding: 18px 0;
+  padding: 18px 20px 18px 0;
   border-bottom: 1px solid var(--line);
+  font-weight: 400;
   text-align: left;
   vertical-align: baseline;
 }
 
-.results th {
-  width: 38%;
-  padding-right: 20px;
-  font-size: var(--pull);
-  font-weight: 400;
-  line-height: 1.1;
+.results th:last-child,
+.results td:last-child {
+  padding-right: 0;
+}
+
+.results thead th {
+  color: var(--grey);
 }
 
 .results span {
@@ -328,6 +337,40 @@ a:focus-visible {
 
   .thesis {
     padding-inline: var(--gutter);
+  }
+
+  /* Each table row stacks, with its column labels above the values. */
+  .results,
+  .results tbody,
+  .results tr,
+  .results tbody th,
+  .results td {
+    display: block;
+  }
+
+  .results thead {
+    display: none;
+  }
+
+  .results tr {
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .results tbody th,
+  .results td {
+    padding: 0;
+    border: 0;
+  }
+
+  .results td {
+    margin-top: 12px;
+  }
+
+  .results [data-label]::before {
+    content: attr(data-label);
+    display: block;
+    color: var(--grey);
   }
 }
 
