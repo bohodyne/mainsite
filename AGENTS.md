@@ -30,7 +30,7 @@ People should experience minimalism and premium. Empty space does the work, and 
 
 - The ring is called "Raybow Brahmā". Its label has no period and must not attract attention: 9px on phones, just outside the ring at the lower right.
 - The name is "Bohemian Dynamics." with a period, in Momo Trust Display, #1a1a1a like the ring's black. No "Inc" with the company name until the company is registered.
-- "PRINCIPIA QUINTESSENTIA" stands only in the footer, upright, without a period.
+- "PRINCIPIA QUINTESSENTIA" stands only in the footer: the bd. logo (`app/bd-logo.svg`) with "PRINCIPIA / QUINTESSENTIA" on two lines to its right, as tall as the logo, upright, without a period.
 - "Open Source / Open Weights / Open Frontiers" has a line height of 0.8.
 - Page text is #252525. The thesis uses three text sizes: title, pull lines and reading text.
 - The verse is Bhagavad-gītā 18.32. It stands above the thesis title, below the "Thesis" label, in the wording rānā approved in `app/thesis.tsx`. Don't reword it. The Sanskrit is upright, on two lines on wide screens. The translation has no quotation marks, and the source line is right-aligned.
