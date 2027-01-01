@@ -24,7 +24,7 @@ Next.js changes often. Read the docs for the installed version in `node_modules/
 
 ## Look
 
-People should experience minimalism and premium. Empty space does the work, and the ring is the only color. Don't add colors, buttons, shadows, pop-ups, a menu or a UI library unless rānā asks. Only the ring and the small arrow move, after one fade-in on load.
+People should experience minimalism and premium. Empty space does the work, and the ring and the footer logo are the only color. Don't add colors, buttons, shadows, pop-ups, a menu or a UI library unless rānā asks. Only the ring and the small arrow move, after one fade-in on load.
 
 ## Decisions by rānā
 
