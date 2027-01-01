@@ -1,6 +1,12 @@
 import type { Metadata } from "next";
-import { Momo_Trust_Display, Ysabeau_Office } from "next/font/google";
+import {
+  Cormorant_Garamond,
+  Momo_Trust_Display,
+  Newsreader,
+  Ysabeau_Office,
+} from "next/font/google";
 import localFont from "next/font/local";
+import { SiteFooter } from "./components/site-footer";
 import "./globals.css";
 
 const momo = Momo_Trust_Display({
@@ -30,7 +36,28 @@ const pagella = localFont({
   preload: false,
 });
 
+// Only for the big title on the thesis page.
+const cormorant = Cormorant_Garamond({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-cormorant",
+  adjustFontFallback: false,
+  preload: false,
+});
+
+// Only for the headings on the two product pages.
+const newsreader = Newsreader({
+  subsets: ["latin"],
+  axes: ["opsz"],
+  variable: "--font-newsreader",
+  adjustFontFallback: false,
+  preload: false,
+});
+
+const fonts = [momo, ysabeau, pagella, cormorant, newsreader];
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://bd.enterprises"),
   title: "Bohemian Dynamics",
   description:
     "We research, engineer, and forward-deploy sovereign-grade, frontier infrastructure for mission-critical institutions and data-driven enterprises.",
@@ -41,9 +68,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       data-scroll-behavior="smooth"
-      className={`${momo.variable} ${ysabeau.variable} ${pagella.variable}`}
+      className={fonts.map((font) => font.variable).join(" ")}
     >
-      <body>{children}</body>
+      <body>
+        {children}
+        <SiteFooter />
+      </body>
     </html>
   );
 }
