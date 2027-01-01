@@ -292,12 +292,27 @@ a:focus-visible {
   min-height: 44px;
 }
 
-.byline {
-  padding-top: 9px;
-  font-size: 13.5px;
-  line-height: 1;
+/* --h is the logo's height. The two lines span it exactly: the first line's
+   capitals start at the logo's top, the second line stands on its bottom. */
+.signature {
+  --h: 56px;
+  display: flex;
+  align-items: center;
+  gap: calc(var(--h) * 0.25);
+}
+
+.signature img {
+  display: block;
+  width: var(--h);
+  height: var(--h);
+}
+
+.signature p {
+  font-size: calc(var(--h) * 0.58);
+  line-height: calc(var(--h) - 1cap);
   letter-spacing: 0.02em;
   white-space: nowrap;
+  text-box: trim-both cap alphabetic;
 }
 
 /* Smaller screens: the blueprint moves above the title. */
@@ -377,6 +392,10 @@ a:focus-visible {
 @media (max-width: 500px) {
   .ring-label {
     font-size: 9px;
+  }
+
+  .signature {
+    --h: 48px;
   }
 }
 

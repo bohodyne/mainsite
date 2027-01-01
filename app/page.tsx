@@ -1,4 +1,5 @@
 import Image from "next/image";
+import bdLogo from "./bd-logo.svg";
 import blueprint from "./blueprint.webp";
 import ring from "./raybow-brahma.svg";
 import { Thesis } from "./thesis";
@@ -41,13 +42,13 @@ export default function Page() {
       </main>
 
       <footer className="footer">
-        <div>
-          <p className="wordmark">
-            Bohemian
+        <div className="signature">
+          <Image src={bdLogo} alt="Bohemian Dynamics" unoptimized />
+          <p>
+            PRINCIPIA
             <br />
-            Dynamics.
+            QUINTESSENTIA
           </p>
-          <p className="byline">PRINCIPIA QUINTESSENTIA</p>
         </div>
         <p>
           <a href="https://bd.enterprises">bd.enterprises</a> &nbsp;|&nbsp; @bohodyne
