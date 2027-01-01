@@ -292,27 +292,38 @@ a:focus-visible {
   min-height: 44px;
 }
 
-/* --h is the logo's height. The two lines span it exactly: the first line's
-   capitals start at the logo's top, the second line stands on its bottom. */
+/* --h is the logo's height. "bd." is as tall as the logo and stands on its bottom.
+   The line below is sized to end where "bd." ends. */
 .signature {
   --h: 56px;
-  display: flex;
-  align-items: center;
-  gap: calc(var(--h) * 0.25);
 }
 
-.signature img {
+.lockup {
+  display: flex;
+  align-items: flex-end;
+  gap: calc(var(--h) * 0.2);
+}
+
+.lockup img {
   display: block;
   width: var(--h);
   height: var(--h);
 }
 
-.signature p {
-  font-size: calc(var(--h) * 0.58);
-  line-height: calc(var(--h) - 1cap);
+.lockup p {
+  font-family: var(--display);
+  font-size: calc(var(--h) * 1.333);
+  line-height: 1;
+  color: var(--black);
+  text-box: trim-both cap alphabetic;
+}
+
+.byline {
+  padding-top: 14px;
+  font-size: calc(var(--h) * 0.259);
+  line-height: 1;
   letter-spacing: 0.02em;
   white-space: nowrap;
-  text-box: trim-both cap alphabetic;
 }
 
 /* Smaller screens: the blueprint moves above the title. */
