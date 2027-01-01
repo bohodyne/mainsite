@@ -43,12 +43,11 @@ export default function Page() {
 
       <footer className="footer">
         <div className="signature">
-          <Image src={bdLogo} alt="Bohemian Dynamics" unoptimized />
-          <p>
-            PRINCIPIA
-            <br />
-            QUINTESSENTIA
-          </p>
+          <div className="lockup">
+            <Image src={bdLogo} alt="Bohemian Dynamics" unoptimized />
+            <p>bd.</p>
+          </div>
+          <p className="byline">PRINCIPIA QUINTESSENTIA</p>
         </div>
         <p>
           <a href="https://bd.enterprises">bd.enterprises</a> &nbsp;|&nbsp; @bohodyne
