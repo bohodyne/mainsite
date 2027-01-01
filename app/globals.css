@@ -293,7 +293,7 @@ a:focus-visible {
 }
 
 /* --h is the logo's height. "bd." is as tall as the logo and stands on its bottom.
-   The line below is sized to end where "bd." ends. */
+   Below, "PRINCIPIA" ends where "bd." ends and "QUINTESSENTIA" runs past it. */
 .signature {
   --h: 56px;
 }
@@ -319,11 +319,12 @@ a:focus-visible {
 }
 
 .byline {
-  padding-top: 14px;
-  font-size: calc(var(--h) * 0.259);
-  line-height: 1;
+  margin-top: calc(var(--h) * 0.3);
+  font-size: calc(var(--h) * 0.684);
+  line-height: 0.95;
   letter-spacing: 0.02em;
   white-space: nowrap;
+  text-box: trim-both cap alphabetic;
 }
 
 /* Smaller screens: the blueprint moves above the title. */

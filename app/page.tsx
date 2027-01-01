@@ -47,7 +47,11 @@ export default function Page() {
             <Image src={bdLogo} alt="Bohemian Dynamics" unoptimized />
             <p>bd.</p>
           </div>
-          <p className="byline">PRINCIPIA QUINTESSENTIA</p>
+          <p className="byline">
+            PRINCIPIA
+            <br />
+            QUINTESSENTIA
+          </p>
         </div>
         <p>
           <a href="https://bd.enterprises">bd.enterprises</a> &nbsp;|&nbsp; @bohodyne
