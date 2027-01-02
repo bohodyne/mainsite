@@ -1,11 +1,13 @@
 # Bohemian Dynamics
 
-The Bohemian Dynamics website: one static page built with Next.js.
+The Bohemian Dynamics website: six static pages built with Next.js.
 
-- `app/page.tsx`: the hero and the footer
-- `app/thesis.tsx`: the thesis text
-- `app/globals.css`: the look
-- `app/layout.tsx`: fonts, page title and description
+- `app/page.tsx`: Home
+- `app/infinyty`, `app/poetical`, `app/thesis`, `app/principia`, `app/join`: the other pages
+- `app/site-facts.ts`: contact address, open roles, imprint and other facts. Parts of the site appear only when their fact is filled in.
+- `app/components`: menu, footer and shared links
+- `app/globals.css`: the shared look. Styles for one page are next to that page.
+- `app/layout.tsx`: fonts and the default title and description
 
 Read `AGENTS.md` before changing the look or the wording. It has the design rules and decisions.
 
@@ -41,7 +43,9 @@ Keep these records on DNS only, because Vercel has its own CDN. If you ever need
 ## Fonts
 
 - **Name:** Momo Trust Display, from Google Fonts
-- **Hero, titles and footer:** Optima on Apple devices, Ysabeau Office from Google Fonts elsewhere
-- **Thesis:** TeX Gyre Pagella, in `app/fonts`, under the GUST Font License
+- **Hero, menu, headings and footer:** Be Vietnam Pro, from Google Fonts, with the device's own interface font as the fallback
+- **Reading text:** Literata, from Google Fonts, with TeX Gyre Pagella as the fallback, in `app/fonts`, under the GUST Font License
+- **Thesis title and Sanskrit verse:** Cormorant Garamond, from Google Fonts
+- **Headings on the two product pages:** Newsreader, from Google Fonts
 
 The build downloads the Google fonts, so it needs internet access. The site serves them itself, and visitors' browsers never contact Google.

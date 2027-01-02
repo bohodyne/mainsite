@@ -1,0 +1,106 @@
+.first {
+  padding-top: clamp(56px, 7vw, 104px);
+}
+
+.near {
+  padding-top: 72px;
+}
+
+/* The two product panels, in the products' own colors. */
+.panels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: clamp(90px, 11vw, 160px);
+}
+
+.panels a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 64px 40px 44px;
+  color: #d9d9d9;
+  text-decoration: none;
+}
+
+.panels .infinyty {
+  background: #3d4c41;
+}
+
+.panels .poetical {
+  background: #37383a;
+}
+
+.panels a:focus-visible {
+  outline-color: currentColor;
+  outline-offset: -8px;
+}
+
+.panels img {
+  display: block;
+  width: 62%;
+  max-width: 420px;
+  height: auto;
+  object-fit: contain;
+}
+
+.panels .wordmark {
+  width: 80%;
+  max-width: 620px;
+  aspect-ratio: 4.6;
+}
+
+.panels .figure {
+  margin: 52px 0;
+  aspect-ratio: 1.47;
+}
+
+.panels .tagline {
+  aspect-ratio: 14;
+}
+
+.panels p {
+  max-width: 27rem;
+  padding-top: 12px;
+  text-align: center;
+}
+
+.panels .tagline + p {
+  padding-top: 40px;
+}
+
+.panels span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: auto;
+  padding-top: 16px;
+  font: 17px/1.2 var(--sans);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.28em;
+}
+
+.panels .poetical span {
+  color: #ffcc01;
+}
+
+.panels a:hover span {
+  text-decoration-thickness: 2px;
+}
+
+.writing {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+@media (max-width: 820px) {
+  .panels {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .panels a {
+    padding: 52px 24px 36px;
+  }
+}
