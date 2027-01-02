@@ -6,8 +6,9 @@
   --accent: #a2468e; /* the ring's purple, only for link hover and focus */
 
   --display: var(--font-momo), "Avenir Next", sans-serif;
-  --sans: Optima, var(--font-ysabeau), Candara, sans-serif;
-  --serif: var(--font-vollkorn), var(--font-pagella), "URW Palladio L", Palatino, "Palatino Linotype", serif;
+  --sans: var(--font-be-vietnam), system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+  --serif: var(--font-literata), var(--font-pagella), "URW Palladio L", Palatino, "Palatino Linotype", serif;
   --title: var(--font-cormorant), Garamond, serif;
   --heading: var(--sans);
 
@@ -23,7 +24,7 @@ body {
   background: #fff;
   color: var(--ink);
   font-family: var(--serif);
-  font-variant-numeric: lining-nums; /* Vollkorn's default 1 looks like a small I */
+  font-variant-numeric: lining-nums;
 }
 
 h1,
@@ -324,14 +325,14 @@ button:focus-visible {
 
 .open {
   margin-left: -0.02em;
-  padding-top: 11cqw;
-  font-size: 23cqw;
-  line-height: 0.8;
+  padding-top: 9.5cqw;
+  font-size: 20.4cqw;
+  line-height: 0.95;
 }
 
 .intro .arrow-link {
   gap: 0.45em;
-  margin-top: 7cqw;
+  margin-top: 5.5cqw;
   font-size: max(15px, 9cqw);
   line-height: 1;
 }
@@ -416,7 +417,7 @@ button:focus-visible {
 
 .byline {
   margin-top: calc(var(--h) * 0.3);
-  font-size: calc(var(--h) * 0.684);
+  font-size: calc(var(--h) * 0.646);
   line-height: 0.95;
   letter-spacing: 0.02em;
   white-space: nowrap;
@@ -445,8 +446,8 @@ button:focus-visible {
   }
 
   .nav {
-    gap: 0 18px;
-    font-size: 16px;
+    gap: 0 14px;
+    font-size: 15px;
   }
 
   .section {

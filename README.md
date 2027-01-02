@@ -43,8 +43,8 @@ Keep these records on DNS only, because Vercel has its own CDN. If you ever need
 ## Fonts
 
 - **Name:** Momo Trust Display, from Google Fonts
-- **Hero, menu, headings and footer:** Optima on Apple devices, Ysabeau Office from Google Fonts elsewhere
-- **Reading text:** Vollkorn, from Google Fonts, with TeX Gyre Pagella as the fallback, in `app/fonts`, under the GUST Font License
+- **Hero, menu, headings and footer:** Be Vietnam Pro, from Google Fonts, with the device's own interface font as the fallback
+- **Reading text:** Literata, from Google Fonts, with TeX Gyre Pagella as the fallback, in `app/fonts`, under the GUST Font License
 - **Thesis title:** Cormorant Garamond, from Google Fonts
 - **Headings on the two product pages:** Newsreader, from Google Fonts
 

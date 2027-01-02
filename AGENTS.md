@@ -15,7 +15,7 @@ Next.js changes often. Read the docs for the installed version in `node_modules/
 ## How it fits together
 
 - Run `npm install` first if `node_modules` is missing. The build needs internet access, because `next/font` downloads the Google fonts.
-- `app/layout.tsx` defines the fonts as CSS variables, and `app/globals.css` combines them into `--display` (the name), `--sans` (hero, menu, headings, pull lines, tables, footer), `--serif` (reading text: Vollkorn, then TeX Gyre Pagella), `--title` (Cormorant Garamond, only for the big thesis title) and `--heading` (`--sans`, but Newsreader on the two product pages).
+- `app/layout.tsx` defines the fonts as CSS variables, and `app/globals.css` combines them into `--display` (the name), `--sans` (hero, menu, headings, pull lines, tables, footer), `--serif` (reading text: Literata, then TeX Gyre Pagella), `--title` (Cormorant Garamond, only for the big thesis title) and `--heading` (`--sans`, but Newsreader on the two product pages).
 - The routes are `/`, `/infinyty`, `/poetical`, `/thesis`, `/principia` and `/join`, each in its own folder in `app/`. `/imprint` and `/privacy` come from `app/[legal]/page.tsx` and exist only while their text is in `app/site-facts.ts`. A new page also needs its own title, description and canonical address, and a line in `app/sitemap.ts`.
 - `app/site-facts.ts` holds the facts only rānā can give. A part whose fact is missing (`null`, `false` or an empty list) is left out of the HTML, not hidden with CSS. Never guess a fact or put placeholder text on a page. What each one switches on:
   - `contactEmail`: "Talk to us" on Join and Infinyty, "Deploy with us" on Infinyty, "Contact" in the footer
@@ -28,7 +28,7 @@ Next.js changes often. Read the docs for the installed version in `node_modules/
 - The footer, menu, page header and arrow link are in `app/components/`. Home has its menu inside the hero instead of the page header.
 - `app/globals.css` has the shared styles, the hero and the footer. Styles for one page are in a CSS module next to it. `.brand-infinyty` and `.brand-poetical` set the product colors as variables.
 - The page browser on Pœtical (`app/poetical/page-browser.tsx`) is the only client component.
-- `--sans` starts with Optima, which only Apple devices have. Others get Ysabeau Office, so a check on a Mac doesn't show what everyone sees.
+- `--sans` is Be Vietnam Pro for everyone, then the device's own interface font. The hero lines, the phone menu and "PRINCIPIA" in the footer are sized to fit its letter widths, so check them if the font changes.
 - The hero is positioned from two variables on `.hero`: `--d` (ring diameter) and `--c` (its vertical center). Text in `.intro` is mostly sized in `cqw`, so it scales with the block's width. Change these variables or the block's width before adjusting individual offsets.
 - Layout changes at 820px (phone layout; the blueprint moves above the thesis title). On the thesis page the section links and source notes move into the column at 1280px. At 500px only the ring label changes, to 9px.
 - `--accent`, the ring's purple, is only for link hover and focus.
@@ -43,7 +43,7 @@ People should experience minimalism and premium. Empty space does the work, and 
 - The ring is called "Raybow Brahmā". Its label has no period and must not attract attention: 9px on phones, just outside the ring at the lower right.
 - The name is "Bohemian Dynamics." with a period, in Momo Trust Display, #1a1a1a like the ring's black. No "Inc" with the company name until the company is registered.
 - The footer shows the bd. logo (`app/bd-logo.svg`) with "bd." to its right in Momo Trust Display, as tall as the logo. "PRINCIPIA QUINTESSENTIA" stands only in the footer, on two lines below the logo ("PRINCIPIA" ends where "bd." ends, "QUINTESSENTIA" runs past it), upright, without a period.
-- "Open Source / Open Weights / Open Frontiers" has a line height of 0.8.
+- "Open Source / Open Weights / Open Frontiers" has a line height of 0.95.
 - Page text is #252525. The thesis title is on three lines at every width.
 - The verse is Bhagavad-gītā 18.32. It opens "Seeing Reality Right Side Up" on the thesis page, in the wording rānā approved there. Don't reword it. The Sanskrit is upright, on two lines on wide screens. The translation has no quotation marks. The source line is right-aligned and reads "— Bhagavad-Gītā, Chapter 18, Verse 32", without Prabhupada's name.
 - The thesis doesn't mention Infinyty 1. Its facts and benchmarks are on the Infinyty page.

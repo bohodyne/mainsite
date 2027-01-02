@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import {
+  Be_Vietnam_Pro,
   Cormorant_Garamond,
+  Literata,
   Momo_Trust_Display,
   Newsreader,
-  Vollkorn,
-  Ysabeau_Office,
 } from "next/font/google";
 import localFont from "next/font/local";
 import { SiteFooter } from "./components/site-footer";
@@ -17,23 +17,23 @@ const momo = Momo_Trust_Display({
   adjustFontFallback: false,
 });
 
-// Stands in for Optima, which only Apple devices have. Not preloaded, so
-// Apple devices never download it.
-const ysabeau = Ysabeau_Office({
-  subsets: ["latin", "latin-ext"],
-  variable: "--font-ysabeau",
+// The hero, menu, headings, notes and footer.
+const beVietnam = Be_Vietnam_Pro({
+  weight: "400",
+  subsets: ["latin"],
+  variable: "--font-be-vietnam",
   adjustFontFallback: false,
-  preload: false,
 });
 
 // The reading text.
-const vollkorn = Vollkorn({
+const literata = Literata({
   subsets: ["latin"],
-  variable: "--font-vollkorn",
+  axes: ["opsz"],
+  variable: "--font-literata",
   adjustFontFallback: false,
 });
 
-// Stands in for Vollkorn.
+// Stands in for Literata.
 const pagella = localFont({
   src: [
     { path: "./fonts/texgyrepagella-regular.woff2", weight: "400", style: "normal" },
@@ -63,7 +63,7 @@ const newsreader = Newsreader({
   preload: false,
 });
 
-const fonts = [momo, ysabeau, vollkorn, pagella, cormorant, newsreader];
+const fonts = [momo, beVietnam, literata, pagella, cormorant, newsreader];
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://bd.enterprises"),
