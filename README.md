@@ -45,7 +45,7 @@ Keep these records on DNS only, because Vercel has its own CDN. If you ever need
 - **Name:** Momo Trust Display, from Google Fonts
 - **Hero, menu, headings and footer:** Be Vietnam Pro, from Google Fonts, with the device's own interface font as the fallback
 - **Reading text:** Literata, from Google Fonts, with TeX Gyre Pagella as the fallback, in `app/fonts`, under the GUST Font License
-- **Thesis title:** Cormorant Garamond, from Google Fonts
+- **Thesis title and Sanskrit verse:** Cormorant Garamond, from Google Fonts
 - **Headings on the two product pages:** Newsreader, from Google Fonts
 
 The build downloads the Google fonts, so it needs internet access. The site serves them itself, and visitors' browsers never contact Google.

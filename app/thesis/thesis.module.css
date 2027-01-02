@@ -93,16 +93,22 @@
 }
 
 .read blockquote {
-  padding-bottom: 12px;
+  padding: 28px 0 56px;
   line-height: 1.5;
+  text-align: right;
 }
 
 .read blockquote p {
   padding-bottom: 12px;
 }
 
-.read blockquote footer {
-  text-align: right;
+.read blockquote [lang] {
+  padding-bottom: 24px;
+  font: 400 clamp(24px, 6.4vw, 29px) / 1.3 var(--title);
+}
+
+.read blockquote cite {
+  font-style: normal;
 }
 
 .list {

@@ -45,7 +45,7 @@ const pagella = localFont({
   preload: false,
 });
 
-// Only for the big title on the thesis page.
+// Only for the big title and the Sanskrit verse on the thesis page.
 const cormorant = Cormorant_Garamond({
   weight: "400",
   subsets: ["latin"],

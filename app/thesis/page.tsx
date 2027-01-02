@@ -125,16 +125,16 @@ export default function Page() {
               <h2 className="heading">Seeing Reality Right Side Up</h2>
               <blockquote>
                 <p lang="sa-Latn">
-                  adharmaṁ dharmam iti yā manyate tamasā-vṛtā,
+                  adharmaṁ dharmam iti yā manyate tamasā-vṛtā&nbsp;|
                   <br />
-                  sarvārthān viparītānśh cha buddhiḥ sā pārtha tāmasī.
+                  sarvārthān viparītānśh cha buddhiḥ sā pārtha tāmasī&nbsp;||
                 </p>
                 <p>
                   That intellect which is enveloped in darkness, imagining the wrong to be the right,
                   and which perceives all things in a perverted, upside-down light, is blinded from
-                  the truth.
+                  the truth.{" "}
+                  <cite className="muted">—&nbsp;Bhagavad-Gītā, Chapter&nbsp;18, Verse&nbsp;32</cite>
                 </p>
-                <footer className="muted">— Bhagavad-Gītā, Chapter 18, Verse 32</footer>
               </blockquote>
               <Noted notes={[7]}>
                 When an industry is blinded by the habits of an outgoing era<sup>7</sup>, it mistakes

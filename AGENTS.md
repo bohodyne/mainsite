@@ -15,7 +15,7 @@ Next.js changes often. Read the docs for the installed version in `node_modules/
 ## How it fits together
 
 - Run `npm install` first if `node_modules` is missing. The build needs internet access, because `next/font` downloads the Google fonts.
-- `app/layout.tsx` defines the fonts as CSS variables, and `app/globals.css` combines them into `--display` (the name), `--sans` (hero, menu, headings, pull lines, tables, footer), `--serif` (reading text: Literata, then TeX Gyre Pagella), `--title` (Cormorant Garamond, only for the big thesis title) and `--heading` (`--sans`, but Newsreader on the two product pages).
+- `app/layout.tsx` defines the fonts as CSS variables, and `app/globals.css` combines them into `--display` (the name), `--sans` (hero, menu, headings, pull lines, tables, footer), `--serif` (reading text: Literata, then TeX Gyre Pagella), `--title` (Cormorant Garamond, only for the big thesis title and the Sanskrit verse) and `--heading` (`--sans`, but Newsreader on the two product pages).
 - The routes are `/`, `/infinyty`, `/poetical`, `/thesis`, `/principia` and `/join`, each in its own folder in `app/`. `/imprint` and `/privacy` come from `app/[legal]/page.tsx` and exist only while their text is in `app/site-facts.ts`. A new page also needs its own title, description and canonical address, and a line in `app/sitemap.ts`.
 - `app/site-facts.ts` holds the facts only rānā can give. A part whose fact is missing (`null`, `false` or an empty list) is left out of the HTML, not hidden with CSS. Never guess a fact or put placeholder text on a page. What each one switches on:
   - `contactEmail`: "Talk to us" on Join and Infinyty, "Deploy with us" on Infinyty, "Contact" in the footer
@@ -45,7 +45,7 @@ People should experience minimalism and premium. Empty space does the work, and 
 - The footer shows the bd. logo (`app/bd-logo.svg`) with "bd." to its right in Momo Trust Display, as tall as the logo. "PRINCIPIA QUINTESSENTIA" stands only in the footer, on two lines below the logo ("PRINCIPIA" ends where "bd." ends, "QUINTESSENTIA" runs past it), upright, without a period.
 - "Open Source / Open Weights / Open Frontiers" has a line height of 0.95.
 - Page text is #252525. The thesis title is on three lines at every width.
-- The verse is Bhagavad-gītā 18.32. It opens "Seeing Reality Right Side Up" on the thesis page, in the wording rānā approved there. Don't reword it. The Sanskrit is upright, on two lines on wide screens. The translation has no quotation marks. The source line is right-aligned and reads "— Bhagavad-Gītā, Chapter 18, Verse 32", without Prabhupada's name.
+- The verse is Bhagavad-gītā 18.32. It opens "Seeing Reality Right Side Up" on the thesis page, in the wording rānā approved there. Don't reword it. The whole quote is right-aligned. The Sanskrit is upright and larger than the text, in Cormorant Garamond, on two lines on wide screens. Its lines end with a danda and a double danda, typed as "|" and "||" because the site's fonts lack the Devanagari signs. The translation has no quotation marks. The source follows the translation directly, in the same paragraph, and reads "— Bhagavad-Gītā, Chapter 18, Verse 32", without Prabhupada's name.
 - The thesis doesn't mention Infinyty 1. Its facts and benchmarks are on the Infinyty page.
 - The site mentions the data room once, in the benchmark paragraph on the Infinyty page: "All 43 ClickBench queries are in the data room."
 - The product is spelled "Infinyty". Never describe the company or its products as "memory" or "agentic memory".
