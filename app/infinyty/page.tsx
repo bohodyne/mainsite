@@ -133,7 +133,7 @@ export default function Page() {
               <p>Faster training of machine learning models. Feast, Hopsworks.</p>
             </div>
             <div>
-              <p className="muted">From 2026</p>
+              <p className="muted">From 2027</p>
               <h3 className="pull">OLIP</h3>
               <p>
                 On-Line Intelligence Processing: autonomous AI at machine clock speed. Infinyty 1.

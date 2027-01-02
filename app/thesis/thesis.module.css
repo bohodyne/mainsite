@@ -142,6 +142,15 @@
   color: inherit;
 }
 
+/* White behind each note keeps it readable over the blueprint. */
+@media (min-width: 1281px) {
+  .notes p {
+    max-width: 20rem;
+    background: #fff;
+    box-shadow: 0 0 14px 12px #fff;
+  }
+}
+
 /* Fades left into the text and dissolves downward. */
 .blueprint {
   position: absolute;

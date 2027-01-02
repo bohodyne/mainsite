@@ -4,6 +4,7 @@ import Link from "next/link";
 import blueprint from "../blueprint.webp";
 import { AxiomBenchLink } from "../components/axiombench-link";
 import { SiteHeader } from "../components/site-nav";
+import { Noted } from "./references";
 import styles from "./thesis.module.css";
 
 export const metadata: Metadata = {
@@ -40,15 +41,15 @@ export default function Page() {
                 The mission of Bohemian Dynamics is to build frontier infrastructure that unlocks
                 autonomous intelligence for the abundance of humanity.
               </p>
-              <p>
+              <Noted notes={[1]}>
                 Artificial intelligence can reason, create, and solve problems faster every day, yet
                 the ground beneath it was built for human patience. Every query, batch job, and
-                workflow still assumes a person sits at the end of it—willing to wait seconds, inspect
-                a screen, and decide tomorrow. That friction is more than a technical bottleneck; it
-                is a tax on human potential. When intelligence spends its lifetime waiting on slow
-                plumbing, breakthroughs in medicine, science, energy, and daily life arrive years
-                later than they should.
-              </p>
+                workflow still assumes a person sits at the end of it<sup>1</sup>—willing to wait
+                seconds, inspect a screen, and decide tomorrow. That friction is more than a
+                technical bottleneck; it is a tax on human potential. When intelligence spends its
+                lifetime waiting on slow plumbing, breakthroughs in medicine, science, energy, and
+                daily life arrive years later than they should.
+              </Noted>
               <p>
                 Most infrastructure in use today forces institutions to fracture their world into
                 slow, disconnected systems—one place for live action and another for overnight
@@ -78,11 +79,12 @@ export default function Page() {
                   humanity.
                 </li>
               </ul>
-              <p>
+              <Noted notes={[2]}>
                 We believe the bitter truth of frontier infrastructure is simple: the breakthroughs
-                that reshape civilization never run on the plumbing of the world they replace. The
-                rest of this thesis explains why, and what has to be built instead.
-              </p>
+                that reshape civilization never run on the plumbing of the world they
+                replace<sup>2</sup>. The rest of this thesis explains why, and what has to be built
+                instead.
+              </Noted>
             </section>
             <section id="frontier-eras">
               <h2 className="heading">The Architecture of Frontier Eras</h2>
@@ -90,44 +92,30 @@ export default function Page() {
                 Humanity has marched across frontiers for thousands of years—from the Bronze Age to
                 the Iron Age, through golden eras, and straight into the Industrial Revolution.
               </p>
-              <p>
+              <Noted notes={[3]}>
                 Roughly 300 years ago, the steam engine ignited that industrial leap by turning
-                coal—long burned only for heat—into the engine of modern civilization. Later, the
-                automobile revolution transformed thick black sludge from the ground into oil, fueling
-                global mobility. Each of these frontier breakthroughs did more than generate
-                exponential wealth; it dismantled old orders, carrying humanity from empire-states to
-                nation-states.
-              </p>
-              <div className={styles.noted}>
-                <p>
-                  Nearly 40 years ago, in 1990, the web server<sup>1</sup> became the steam engine of
-                  our era. It sparked the information revolution by turning idle copper telephone
-                  wires—once built only to wait for human voices—into high-bandwidth conduits for
-                  bytes. And just as the automobile followed steam, the launch of ChatGPT ignited the
-                  autonomous revolution. AI researchers tasted the Bitter Lesson<sup>2</sup>: deep
-                  learning, long dismissed as impractical and compute-hungry, suddenly unlocked
-                  intelligence simply by scaling onto larger GPUs.
-                </p>
-                <div className={styles.notes}>
-                  <p>
-                    <sup>1</sup> CERN,{" "}
-                    <a href="https://home.cern/science/computing/the-birth-of-the-web/short-history-web/">
-                      A short history of the Web
-                    </a>
-                  </p>
-                  <p>
-                    <sup>2</sup> Rich Sutton,{" "}
-                    <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">The Bitter
-                    Lesson</a> (2019)
-                  </p>
-                </div>
-              </div>
-              <p>
-                Now, we stand at the next frontier. Just as software once ate the material world, AI
-                is eating software itself. Yet while compute has scaled to unprecedented heights, the
-                data substrate beneath it remains trapped in the era of human patience—built for
-                copper-wire thinking rather than autonomous execution at machine speed.
-              </p>
+                coal<sup>3</sup>—long burned only for heat—into the engine of modern civilization.
+                Later, the automobile revolution transformed thick black sludge from the ground into
+                oil, fueling global mobility. Each of these frontier breakthroughs did more than
+                generate exponential wealth; it dismantled old orders, carrying humanity from
+                empire-states to nation-states.
+              </Noted>
+              <Noted notes={[4, 5]}>
+                Nearly 40 years ago, in 1990, the web server<sup>4</sup> became the steam engine of
+                our era. It sparked the information revolution by turning idle copper telephone
+                wires—once built only to wait for human voices—into high-bandwidth conduits for
+                bytes. And just as the automobile followed steam, the launch of ChatGPT ignited the
+                autonomous revolution. AI researchers tasted the Bitter Lesson<sup>5</sup>: deep
+                learning, long dismissed as impractical and compute-hungry, suddenly unlocked
+                intelligence simply by scaling onto larger GPUs.
+              </Noted>
+              <Noted notes={[6]}>
+                Now, we stand at the next frontier. Just as software once ate the material
+                world<sup>6</sup>, AI is eating software itself. Yet while compute has scaled to
+                unprecedented heights, the data substrate beneath it remains trapped in the era of
+                human patience—built for copper-wire thinking rather than autonomous execution at
+                machine speed.
+              </Noted>
               <p className={`pull ${styles.closing}`}>
                 What was once the frontier is now legacy, while what was once fiction is today’s
                 frontier.
@@ -148,11 +136,11 @@ export default function Page() {
                 </p>
                 <footer className="muted">— Bhagavad-Gītā, Chapter 18, Verse 32</footer>
               </blockquote>
-              <p>
-                When an industry is blinded by the habits of an outgoing era, it mistakes the wrong
-                path for the right one—treating surface-level patches as foundational progress while
-                viewing reality upside down.
-              </p>
+              <Noted notes={[7]}>
+                When an industry is blinded by the habits of an outgoing era<sup>7</sup>, it mistakes
+                the wrong path for the right one—treating surface-level patches as foundational
+                progress while viewing reality upside down.
+              </Noted>
               <p>
                 Today, that upside-down thinking appears everywhere in artificial intelligence.
                 Billions pour into training larger models while the ground beneath them remains
@@ -160,11 +148,11 @@ export default function Page() {
                 databases designed decades ago for occasional human clicks, and wonders why autonomous
                 agents stall out waiting on plumbing.
               </p>
-              <p>
+              <Noted notes={[8]}>
                 True breakthroughs do not come from bloated teams patching old paradigms. They are
-                forged by tiny, relentless teams of one or two people pouring deep conviction into
-                what others dismiss as impossible.
-              </p>
+                forged by tiny, relentless teams of one or two people<sup>8</sup> pouring deep
+                conviction into what others dismiss as impossible.
+              </Noted>
               <p>Bohemian Dynamics was founded on a singular conviction.</p>
               <p className={`pull ${styles.conviction}`}>
                 Frontier infrastructure is the primary vector to advance autonomous intelligence and
@@ -194,21 +182,21 @@ export default function Page() {
                   static models.
                 </li>
                 <li>
-                  From 2026 onward, On-Line Intelligence Processing—OLIP—will power autonomous systems
+                  From 2027 onward, On-Line Intelligence Processing—OLIP—will power autonomous systems
                   operating at machine clock speed.
                 </li>
               </ul>
-              <p>
-                For three decades, every database was built for human patience. When autonomous agents
-                reason across long horizons, that foundation collapses. Splitting live operations from
-                analytical reflection creates fatal delays—turning intelligence into a spectator
-                waiting on stale pipelines.
-              </p>
+              <Noted notes={[9]}>
+                For three decades, every database was built for human patience. When autonomous
+                agents reason across long horizons, that foundation collapses. Splitting live
+                operations from analytical reflection creates fatal delays<sup>9</sup>—turning
+                intelligence into a spectator waiting on stale pipelines.
+              </Noted>
               <p className={`pull ${styles.aside}`}>Truth in an autonomous world is never frozen.</p>
-              <p>
-                Like a Bayesian system updating its beliefs as new evidence arrives, living truth
-                evolves continuously with every signal.
-              </p>
+              <Noted notes={[10]}>
+                Like a Bayesian system updating its beliefs as new evidence arrives<sup>10</sup>,
+                living truth evolves continuously with every signal.
+              </Noted>
               <p>
                 You cannot achieve machine velocity by stapling vector indexes onto engines from
                 another era. Every extra hop, lock, and index rebuild taxes the intelligence running
@@ -224,11 +212,12 @@ export default function Page() {
                 craft: delivering under market-open pressure. Later, building experimentation and
                 intelligence platforms across Gojek Tokopedia and HelloFresh taught us the rest.
               </p>
-              <p>
-                Everyone building products—from editors to systems engineers—loves shipping fast today
-                and faster tomorrow. Yet raw velocity turns into debt when shortcuts come due. The
-                real divide lies between getting things done quick and getting things done right.
-              </p>
+              <Noted notes={[11]}>
+                Everyone building products—from editors to systems engineers—loves shipping fast
+                today and faster tomorrow. Yet raw velocity turns into debt when shortcuts come
+                due<sup>11</sup>. The real divide lies between getting things done quick and getting
+                things done right.
+              </Noted>
               <p>
                 Closing that gap depends on the Environment—a working culture that pairs rapid testing
                 with uncompromising engineering standards. In that setting, complex challenges
