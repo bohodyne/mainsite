@@ -15,7 +15,7 @@ Next.js changes often. Read the docs for the installed version in `node_modules/
 ## How it fits together
 
 - Run `npm install` first if `node_modules` is missing. The build needs internet access, because `next/font` downloads the Google fonts.
-- `app/layout.tsx` defines the fonts as CSS variables, and `app/globals.css` combines them into `--display` (the name), `--sans` (hero, menu, headings, pull lines, tables, footer), `--serif` (reading text), `--title` (Cormorant Garamond, only for the big thesis title) and `--heading` (`--sans`, but Newsreader on the two product pages).
+- `app/layout.tsx` defines the fonts as CSS variables, and `app/globals.css` combines them into `--display` (the name), `--sans` (hero, menu, headings, pull lines, tables, footer), `--serif` (reading text: Vollkorn, then TeX Gyre Pagella), `--title` (Cormorant Garamond, only for the big thesis title) and `--heading` (`--sans`, but Newsreader on the two product pages).
 - The routes are `/`, `/infinyty`, `/poetical`, `/thesis`, `/principia` and `/join`, each in its own folder in `app/`. `/imprint` and `/privacy` come from `app/[legal]/page.tsx` and exist only while their text is in `app/site-facts.ts`. A new page also needs its own title, description and canonical address, and a line in `app/sitemap.ts`.
 - `app/site-facts.ts` holds the facts only rānā can give. A part whose fact is missing (`null`, `false` or an empty list) is left out of the HTML, not hidden with CSS. Never guess a fact or put placeholder text on a page. What each one switches on:
   - `contactEmail`: "Talk to us" on Join and Infinyty, "Deploy with us" on Infinyty, "Contact" in the footer

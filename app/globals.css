@@ -7,7 +7,7 @@
 
   --display: var(--font-momo), "Avenir Next", sans-serif;
   --sans: Optima, var(--font-ysabeau), Candara, sans-serif;
-  --serif: var(--font-pagella), "URW Palladio L", Palatino, "Palatino Linotype", serif;
+  --serif: var(--font-vollkorn), var(--font-pagella), "URW Palladio L", Palatino, "Palatino Linotype", serif;
   --title: var(--font-cormorant), Garamond, serif;
   --heading: var(--sans);
 
@@ -23,6 +23,7 @@ body {
   background: #fff;
   color: var(--ink);
   font-family: var(--serif);
+  font-variant-numeric: lining-nums; /* Vollkorn's default 1 looks like a small I */
 }
 
 h1,

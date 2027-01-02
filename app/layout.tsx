@@ -3,6 +3,7 @@ import {
   Cormorant_Garamond,
   Momo_Trust_Display,
   Newsreader,
+  Vollkorn,
   Ysabeau_Office,
 } from "next/font/google";
 import localFont from "next/font/local";
@@ -25,6 +26,14 @@ const ysabeau = Ysabeau_Office({
   preload: false,
 });
 
+// The reading text.
+const vollkorn = Vollkorn({
+  subsets: ["latin"],
+  variable: "--font-vollkorn",
+  adjustFontFallback: false,
+});
+
+// Stands in for Vollkorn.
 const pagella = localFont({
   src: [
     { path: "./fonts/texgyrepagella-regular.woff2", weight: "400", style: "normal" },
@@ -54,7 +63,7 @@ const newsreader = Newsreader({
   preload: false,
 });
 
-const fonts = [momo, ysabeau, pagella, cormorant, newsreader];
+const fonts = [momo, ysabeau, vollkorn, pagella, cormorant, newsreader];
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://bd.enterprises"),
